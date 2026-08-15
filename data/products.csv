@@ -1,0 +1,15 @@
+sku,name,department,unit_cost
+SKU-1001,Wireless Mouse,Electronics,8.5
+SKU-1002,USB-C Hub,Electronics,15.0
+SKU-1003,Bluetooth Speaker,Electronics,22.0
+SKU-1004,Laptop Stand,Electronics,18.0
+SKU-2001,Non-stick Pan Set,Home & Kitchen,30.0
+SKU-2002,Electric Kettle,Home & Kitchen,20.0
+SKU-2003,Air Fryer,Home & Kitchen,45.0
+SKU-2004,Table Lamp,Home & Kitchen,12.0
+SKU-3001,Cotton T-Shirt,Apparel,6.0
+SKU-3002,Winter Jacket,Apparel,40.0
+SKU-3003,Running Shoes,Apparel,35.0
+SKU-4001,Notebook Pack,Stationery,3.0
+SKU-4002,Gel Pens (10pk),Stationery,2.5
+SKU-4003,Desk Organizer,Stationery,9.0
